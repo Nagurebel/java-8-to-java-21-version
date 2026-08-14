@@ -7,6 +7,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class SpringBootCrudApplication {
 
 	public static void main(String[] args) {
+		System.out.println("Java version: " + System.getProperty("java.version"));
+		System.out.println("Java runtime: " + System.getProperty("java.runtime.version"));
+		System.out.println("Java home: " + System.getProperty("java.home"));
 		SpringApplication.run(SpringBootCrudApplication.class, args);
 	}
 }
